@@ -56,3 +56,7 @@ Dezelfde gegevens als JSON (`https://p2000overzicht.nl/api/meldingen/<plaats>`) 
 uv venv --python 3.13 && uv pip install pytest-homeassistant-custom-component
 .venv/bin/python -m pytest -q
 ```
+
+## Onderhoud
+
+Onderhouden door het bedrijf achter [p2000overzicht.nl](https://p2000overzicht.nl). Meldingen of ideeën: [issues](https://github.com/clardale/p2000-home-assistant/issues).
