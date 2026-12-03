@@ -1,0 +1,11 @@
+{
+  "domain": "p2000_overzicht",
+  "name": "P2000 Overzicht",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://p2000overzicht.nl/home-assistant",
+  "issue_tracker": "https://github.com/clardale/p2000-home-assistant/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

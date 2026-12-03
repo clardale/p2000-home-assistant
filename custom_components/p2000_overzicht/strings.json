@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "P2000 Overzicht",
+        "description": "Meldingen van brandweer, ambulance en politie in je eigen plaats, zonder RTL-SDR-stick. Geen officiële bron; bel bij nood 112.",
+        "data": { "plaats": "Plaats (bijvoorbeeld Dordrecht of Den Haag)" }
+      }
+    },
+    "error": {
+      "onbekende_plaats": "Die plaats kennen we niet. Zoek hem op p2000overzicht.nl.",
+      "geen_verbinding": "p2000overzicht.nl is nu niet bereikbaar."
+    },
+    "abort": { "already_configured": "Deze plaats staat er al in." }
+  }
+}
