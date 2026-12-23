@@ -12,8 +12,8 @@ Bel bij nood **112**.
 [![Open je Home Assistant en voeg deze repository toe aan de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=p2000-home-assistant&category=integration)
 
 1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
-   `https://github.com/clardale/p2000-home-assistant`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
-   gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
+   `https://github.com/clardale/p2000-home-assistant`. Druk op *Toevoegen*. De eerste keer vraagt Home
+   Assistant je akkoord op de risico's, en om GitHub te koppelen; daar heb je een gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
 2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. Instellingen, Apparaten en diensten, *Integratie toevoegen*, *P2000 Overzicht*, typ je plaats
    (bijvoorbeeld `Dordrecht` of `Den Haag`). Een onbekende plaats wordt meteen gemeld.
