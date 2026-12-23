@@ -13,7 +13,7 @@ Bel bij nood **112**.
 
 1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
    `https://github.com/clardale/p2000-home-assistant`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
-   gratis GitHub-account voor nodig.
+   gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
 2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. Instellingen, Apparaten en diensten, *Integratie toevoegen*, *P2000 Overzicht*, typ je plaats
    (bijvoorbeeld `Dordrecht` of `Den Haag`). Een onbekende plaats wordt meteen gemeld.
