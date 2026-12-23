@@ -1,21 +1,26 @@
 # P2000 Overzicht voor Home Assistant
 
 P2000-meldingen (brandweer, ambulance, politie) van je eigen plaats in Home Assistant,
-**zonder RTL-SDR-stick en antenne**. Gratis, geen account, geen sleutel. De gegevens komen van
+**zonder RTL-SDR-stick en antenne**. Gratis, geen account bij ons, geen sleutel. De gegevens komen van
 [p2000overzicht.nl](https://p2000overzicht.nl/home-assistant).
 
 Het is geen alarmlijn en niet de officiële bron: meldingen kunnen vertraagd of onvolledig zijn.
 Bel bij nood **112**.
 
-## Installeren (HACS)
+## Installeren
 
-1. HACS, drie puntjes rechtsboven, *Aangepaste repositories*: voeg
-   `https://github.com/clardale/p2000-home-assistant` toe als type *Integratie*.
-2. Download *P2000 Overzicht* en herstart Home Assistant.
+[![Open je Home Assistant en voeg deze repository toe aan de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=p2000-home-assistant&category=integration)
+
+1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
+   `https://github.com/clardale/p2000-home-assistant`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
+   gratis GitHub-account voor nodig.
+2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. Instellingen, Apparaten en diensten, *Integratie toevoegen*, *P2000 Overzicht*, typ je plaats
    (bijvoorbeeld `Dordrecht` of `Den Haag`). Een onbekende plaats wordt meteen gemeld.
 
-Zonder HACS: kopieer `custom_components/p2000_overzicht` naar je eigen `custom_components`.
+De Marketplace zit in Home Assistant sinds versie 2026.11. Op een oudere versie gaat het via [HACS](https://hacs.xyz), met
+dezelfde knop. Met de hand kan ook: kopieer `custom_components/p2000_overzicht` naar de map `custom_components` in
+je configuratiemap en start Home Assistant opnieuw.
 
 ## Wat je krijgt
 
