@@ -41,7 +41,10 @@ automation:
         entity_id: sensor.p2000_dordrecht
     conditions:
       - condition: template
-        value_template: "{{ trigger.to_state.state not in ['geen', 'unknown', 'unavailable'] }}"
+        value_template: >
+          {% set oud = (trigger.from_state.attributes if trigger.from_state else {}).get('meldingen') %}
+          {% set nu = trigger.to_state.attributes.get('meldingen') %}
+          {{ nu and oud is not none and (not oud or nu[0].tijd > oud[0].tijd) }}
     actions:
       - action: notify.mobile_app_mijn_telefoon
         data:
